@@ -24,7 +24,7 @@ export const Experience = () => {
       />
       <div className="relative max-w-screen-md">
         {experiencesData.map(
-          ({ title, description, company, link, period, technologies }) => (
+          ({ title, description, company, link, period }) => (
             <div
               key={company}
               className="not-last:pb-12 relative pl-8 [&:not(:last-child)]:pb-10"
@@ -71,16 +71,6 @@ export const Experience = () => {
                   </div>
                 </div>
                 <p className="text-muted-foreground">{description}</p>
-                <div className="flex flex-wrap gap-2">
-                  {technologies.map((tech) => (
-                    <div
-                      key={tech}
-                      className="rounded-full border px-3 py-1 text-sm "
-                    >
-                      {tech}
-                    </div>
-                  ))}
-                </div>
               </motion.div>
             </div>
           )

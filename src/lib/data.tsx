@@ -129,15 +129,6 @@ export const experiencesData = [
     description:
       "I work directly with clients to scope requirements, then design the solution and see the project through to delivery. I build across the stack myself — frontend, backend, AWS infrastructure, CI/CD — choose which services each project uses, and review my teammates' code.",
     period: '2024 - present',
-    technologies: [
-      'Next.js',
-      'React',
-      'TypeScript',
-      'FastAPI',
-      'Node.js',
-      'PostgreSQL',
-      'AWS',
-    ],
   },
   {
     title: 'Senior Content & Curriculum Development Specialist',
@@ -146,12 +137,6 @@ export const experiencesData = [
     description:
       "I designed training programs for insurance products, compliance, and sales, and ran the company's learning platform with regional teams. That job gave me the insurance domain knowledge and the habit of explaining complex things clearly — both still useful now as an engineer.",
     period: '2018 - 2024',
-    technologies: [
-      'Insurance domain',
-      'Litmos LMS',
-      'Training',
-      'Documentation',
-    ],
   },
 ] as const;
 

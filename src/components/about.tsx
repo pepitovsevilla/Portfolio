@@ -32,13 +32,13 @@ export const About = () => {
         <div className="max-w-2xl text-center leading-7 md:text-left">
           <p className="mb-4">
             I&apos;ve built web apps for businesses in insurance, distribution,
-            retail, and public records. On each one I work the whole stack:
-            frontend, API, database, and the AWS infrastructure underneath.
+            retail, and public records. Each project starts with learning how
+            the business works.
           </p>
           <p>
-            I also lead teams. My background in learning and development taught
-            me to explain technical work in plain terms, so I&apos;m usually the
-            one translating between engineers and the business side.
+            I also lead teams. I came to engineering from learning and
+            development, so I translate between the engineers and the business
+            side.
           </p>
         </div>
       </div>
