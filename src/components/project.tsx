@@ -114,12 +114,15 @@ export const Project = ({ project, index }: TProps) => {
       </div>
       <p className="text-muted-foreground mb-4">{description}</p>
       {architecture && (
-        <div className="bg-muted/40 mb-4 rounded border-l-2 px-3 py-2">
-          <p className="text-muted-foreground mb-0.5 text-xs font-semibold uppercase tracking-wide">
+        <details className="bg-muted/40 group mb-4 rounded border-l-2">
+          <summary className="text-muted-foreground hover:text-foreground flex cursor-pointer list-none items-center justify-between gap-2 px-3 py-2 text-xs font-semibold uppercase tracking-wide transition-colors [&::-webkit-details-marker]:hidden">
             How it&apos;s built
+            <Icons.chevronDown className="size-4 shrink-0 transition-transform duration-200 group-open:rotate-180" />
+          </summary>
+          <p className="text-muted-foreground px-3 pb-2 text-sm">
+            {architecture}
           </p>
-          <p className="text-muted-foreground text-sm">{architecture}</p>
-        </div>
+        </details>
       )}
       <div className="mt-auto flex flex-wrap gap-2">
         {technologies.map((tech) => (
