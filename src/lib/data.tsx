@@ -156,6 +156,13 @@ export const certificationsData: readonly TCertification[] = [
       'https://www.credly.com/badges/76881eef-29e6-42f5-bab6-9eb382f35395/public_url',
   },
   {
+    name: 'AWS Certified Developer – Associate',
+    issuer: 'Amazon Web Services',
+    image: '/images/aws-dva.png',
+    verifyLink:
+      'https://www.credly.com/badges/352c6ff6-2374-41ba-be77-f99a878a1a02/public_url',
+  },
+  {
     name: 'Learning Design and Evaluation',
     issuer: 'Ateneo Center for Organization Research and Development',
     image: '/images/ateneo-cord.png',
