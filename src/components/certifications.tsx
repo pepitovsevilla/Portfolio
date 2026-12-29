@@ -27,13 +27,14 @@ export const Certifications = () => {
               whileInView={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.05 * index }}
               viewport={{ once: true }}
-              className="bg-background flex w-64 flex-col items-center gap-3 rounded-lg border p-6 text-center"
+              className="bg-background flex w-64 flex-col items-center gap-3 rounded-lg border p-5 text-center"
             >
               <Image
                 src={image}
                 alt={name}
-                width={88}
-                height={88}
+                width={48}
+                height={48}
+                className="size-12"
                 unoptimized
               />
               <div>
