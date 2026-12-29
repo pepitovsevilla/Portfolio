@@ -140,6 +140,24 @@ export const experiencesData = [
   },
 ] as const;
 
+export const educationData = [
+  {
+    degree: 'Master of Business Administration (MBA)',
+    school: 'Ateneo Graduate School of Business',
+    period: 'January 2027 - present (ongoing)',
+  },
+  {
+    degree: 'Diploma in Computer Science',
+    school: 'University of the Philippines Open University',
+    period: '2024',
+  },
+  {
+    degree: 'BS Home Economics',
+    school: 'University of the Philippines Diliman',
+    period: '2018',
+  },
+] as const;
+
 export type TCertification = {
   name: string;
   issuer: string;

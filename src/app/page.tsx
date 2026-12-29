@@ -1,6 +1,7 @@
 import { About } from '@/components/about';
 import { Certifications } from '@/components/certifications';
 import { Contact } from '@/components/contact';
+import { Education } from '@/components/education';
 import { Experience } from '@/components/experience';
 import { Footer } from '@/components/footer';
 import { Header } from '@/components/header';
@@ -18,6 +19,7 @@ const HomePage = async () => {
         <SectionDivider />
         <About />
         <Experience />
+        <Education />
         <Certifications />
         <Projects />
         <Contact />
