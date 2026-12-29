@@ -148,7 +148,7 @@ export const educationData = [
     period: 'January 2027 - present (ongoing)',
   },
   {
-    degree: 'Diploma in Computer Science',
+    degree: 'Dip. Computer Science',
     school: 'University of the Philippines Open University',
     image: '/images/upou.webp',
     period: '2024',
