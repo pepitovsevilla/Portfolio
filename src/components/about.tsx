@@ -32,8 +32,7 @@ export const About = () => {
         <div className="max-w-2xl text-center leading-7 md:text-left">
           <p className="mb-4">
             I&apos;ve built web apps for businesses in insurance, distribution,
-            retail, and public records. Each project starts with learning how
-            the business works.
+            retail, and public records.
           </p>
           <p>
             I also lead teams. I came to engineering from learning and
