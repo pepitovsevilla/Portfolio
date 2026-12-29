@@ -54,9 +54,8 @@ export const Intro = () => {
         }}
         className="text-muted-foreground max-w-xl"
       >
-        I collaborate with clients to define what their business needs and what
-        could run better, then I design the architecture, build the solution,
-        and deploy it.
+        I collaborate with clients to define their business needs, then design,
+        build, and deploy the software to meet them.
       </motion.p>
       <motion.div
         initial={{ opacity: 0, y: 100 }}
