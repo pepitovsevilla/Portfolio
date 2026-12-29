@@ -7,7 +7,6 @@ export const siteConfig = {
   keywords: [
     'Pepito Sevilla',
     'Software Engineer',
-    'Software Developer',
     'Web Developer',
     'Philippines',
     'Metro Manila',
