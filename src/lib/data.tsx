@@ -202,13 +202,14 @@ export type TSkillGroup = {
 
 export const skillGroups: readonly TSkillGroup[] = [
   {
-    label: 'Frontend',
+    label: 'Infrastructure & DevOps',
     skills: [
-      { name: 'React', icon: <Icons.react className="size-5" /> },
-      { name: 'Next.js', icon: <Icons.nextjs className="size-5" /> },
-      { name: 'TypeScript', icon: <Icons.typescript className="size-5" /> },
-      { name: 'JavaScript', icon: <Icons.javascript className="size-5" /> },
-      { name: 'Tailwind CSS', icon: <Icons.tailwind className="size-5" /> },
+      { name: 'AWS', icon: <Icons.aws className="size-5" /> },
+      { name: 'Docker', icon: <Icons.docker className="size-5" /> },
+      {
+        name: 'GitHub Actions',
+        icon: <Icons.githubActions className="size-5" />,
+      },
     ],
   },
   {
@@ -223,14 +224,22 @@ export const skillGroups: readonly TSkillGroup[] = [
     ],
   },
   {
-    label: 'Infrastructure & DevOps',
+    label: 'Frontend',
     skills: [
-      { name: 'AWS', icon: <Icons.aws className="size-5" /> },
-      { name: 'Docker', icon: <Icons.docker className="size-5" /> },
-      {
-        name: 'GitHub Actions',
-        icon: <Icons.githubActions className="size-5" />,
-      },
+      { name: 'React', icon: <Icons.react className="size-5" /> },
+      { name: 'Next.js', icon: <Icons.nextjs className="size-5" /> },
+      { name: 'TypeScript', icon: <Icons.typescript className="size-5" /> },
+      { name: 'JavaScript', icon: <Icons.javascript className="size-5" /> },
+      { name: 'Tailwind CSS', icon: <Icons.tailwind className="size-5" /> },
+    ],
+  },
+  {
+    label: 'Development Tools',
+    skills: [
+      { name: 'Claude', icon: <Icons.claude className="size-5" /> },
+      { name: 'ChatGPT', icon: <Icons.openai className="size-5" /> },
+      { name: 'Gemini', icon: <Icons.gemini className="size-5" /> },
+      { name: 'Git', icon: <Icons.git className="size-5" /> },
     ],
   },
 ] as const;
