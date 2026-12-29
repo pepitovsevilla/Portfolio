@@ -142,18 +142,21 @@ export const experiencesData = [
 
 export const educationData = [
   {
-    degree: 'Master of Business Administration (MBA)',
+    degree: 'Master in Business Administration (MBA)',
     school: 'Ateneo Graduate School of Business',
+    image: '/images/ateneo.webp',
     period: 'January 2027 - present (ongoing)',
   },
   {
     degree: 'Diploma in Computer Science',
     school: 'University of the Philippines Open University',
+    image: '/images/upou.webp',
     period: '2024',
   },
   {
     degree: 'BS Home Economics',
     school: 'University of the Philippines Diliman',
+    image: '/images/up-diliman.webp',
     period: '2018',
   },
 ] as const;
