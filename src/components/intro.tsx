@@ -54,8 +54,9 @@ export const Intro = () => {
         }}
         className="text-muted-foreground max-w-xl"
       >
-        I work with clients to figure out what they need, then design, build,
-        and deploy it on AWS.
+        I collaborate with clients to define what their business needs and what
+        could run better, then I design the architecture, build the solution,
+        and deploy it.
       </motion.p>
       <motion.div
         initial={{ opacity: 0, y: 100 }}
