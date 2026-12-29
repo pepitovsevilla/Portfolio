@@ -1,9 +1,9 @@
 import { env } from '@/env.mjs';
 
 export const siteConfig = {
-  title: 'Pepito Sevilla | Software Developer',
+  title: 'Pepito Sevilla | Software Engineer',
   description:
-    "Hi, I'm Pepito Sevilla — a software developer based in Metro Manila. I build production web apps end-to-end, from React/Next.js interfaces to Python and Node.js backends and the AWS infrastructure that runs them.",
+    "Hi, I'm Pepito Sevilla — a software engineer based in Metro Manila. I build production web apps end-to-end, from React/Next.js interfaces to Python and Node.js backends and the AWS infrastructure that runs them.",
   keywords: [
     'Pepito Sevilla',
     'Software Engineer',

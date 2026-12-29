@@ -42,7 +42,7 @@ export const Intro = () => {
       >
         Hi I&#39;m Pepito Sevilla, a{' '}
         <span className="bg-gradient-to-r from-rose-700 to-pink-600 bg-clip-text text-transparent">
-          Software Developer
+          Software Engineer
         </span>{' '}
         based in Mandaluyong, Philippines.
       </motion.h1>
